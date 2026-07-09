@@ -1,0 +1,23 @@
+# Copy this file to config.yaml and adjust it for your Telegram account.
+
+listen:
+  # Optional. Leave empty to listen to all dialogs available to your account.
+  # Values may be public usernames, invite-style usernames, numeric IDs, or titles.
+  chats: []
+
+notify:
+  # "me" sends to Saved Messages. You can also use a username, numeric ID, or chat title.
+  target: me
+  # First version sends matched messages immediately. Digest modes can be added later.
+  mode: realtime
+
+filter:
+  include_keywords:
+    - 远程
+    - 前端
+    - ai前端
+  exclude_keywords:
+    - 成人视频
+
+storage:
+  sqlite_path: data/messages.sqlite3
